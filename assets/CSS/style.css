@@ -1,0 +1,59 @@
+/* Estilos generales */
+html, body {
+    padding: 20px; /* Espacio de 20px en los 4 lados */
+    box-sizing: border-box;
+    margin: 0;
+    /* Fondo con gradiente para simular una mesa de fieltro */
+    background-color: #105928;
+    background-image: radial-gradient(circle, #2a8c4a, #105928);
+    color: white;
+    font-family: 'Merriweather', serif;
+    height: 100%;
+}
+
+/* Título del juego */
+.titulo {
+    margin: 0 0 20px 0;
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.2);
+    border-bottom: 4px solid #c8a300; /* Borde dorado para un toque elegante */
+}
+
+
+/* Contenedor de las cartas para alinearlas */
+.cartas-container {
+    height: 220px;
+    padding-left: 50px; /* Un pequeño margen para que no empiecen pegadas al borde */
+    position: relative;
+}
+
+/* Estilo individual de cada carta */
+.carta {
+    position: absolute; /* Usamos position absolute para superponerlas dentro del contenedor relativo */
+    width: 140px;
+    border-radius: 10px;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease; /* Pequeña transición al pasar el mouse */
+}
+
+/* Efecto hover para las cartas */
+.carta:hover {
+    transform: translateY(-10px);
+    z-index: 10;
+}
+
+/* Posicionamiento superpuesto de las cartas */
+/* NOTA: Esto deberá ser manejado por JavaScript al añadir cartas, 
+   pero para el ejemplo visual lo hacemos con CSS */
+.cartas-container img:nth-child(1) { left: 50px; }
+.cartas-container img:nth-child(2) { left: 115px; } /* 50 + 65 */
+.cartas-container img:nth-child(3) { left: 180px; } /* 115 + 65 */
+.cartas-container img:nth-child(4) { left: 245px; } /* 180 + 65 */
+
+/* Estilo para los marcadores de puntos */
+.punteo {
+    font-weight: 700;
+}

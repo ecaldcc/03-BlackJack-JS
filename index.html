@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackJack</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/CSS/style.css">
+</head>
+<body>
+
+    <header class="titulo">
+        <h1>BlackJack</h1>
+    </header>
+
+    <main class="container mt-4">
+
+        <div class="row text-center mb-4">
+            <div class="col">
+                <button class="btn btn-danger mr-2">Nuevo Juego</button>
+                <button class="btn btn-primary mr-2">Pedir Carta</button>
+                <button class="btn btn-primary">Detener</button>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="col-12 col-md-6 mb-4">
+                <h2 class="punteo">Jugador - <small>0</small></h2>
+                <div id="jugador-cartas" class="cartas-container">
+                    <img class="carta" src="assets/cartas/10C.png">
+                    <img class="carta" src="assets/cartas/8C.png">
+                    <img class="carta" src="assets/cartas/AD.png">
+                    <img class="carta" src="assets/cartas/AC.png">
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 mb-4">
+                <h2 class="punteo">Computadora - <small>0</small></h2>
+                <div id="computadora-cartas" class="cartas-container">
+                    <img class="carta" src="assets/cartas/3C.png">
+                    <img class="carta" src="assets/cartas/4C.png">
+                    <img class="carta" src="assets/cartas/5D.png">
+                    <img class="carta" src="assets/cartas/6C.png">
+                </div>
+            </div>
+
+        </div>
+    </main> 
+    <script src="assets/JS/underscore-UMD.js"></script>
+    <script src="assets/JS/juego.js"></script>
+</body>
+</html>
